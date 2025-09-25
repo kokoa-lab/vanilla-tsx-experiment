@@ -13,7 +13,6 @@ const App = (
   <div id="app">
     <Title text="Hello Vanilla TSX" />
     <SubTitle text="This is a subtitle" />
-    <p> asdasdasd11111 </p>
     <Button label="Click me" onclick={() => alert("clicked!")} />
   </div>
 );

@@ -9,7 +9,10 @@
   "scripts": {
     "build": "npx tsc --outDir dist --module ES2020 && node fix-imports.js",
     "dev": "npx http-server . -p 3000",
+    "dev:watch": "node watch-dev.js",
+    "dev:ts": "node --experimental-strip-types --watch",
     "start": "npm run build && npm run dev",
+    "start:dev": "npm run dev:watch",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "devDependencies": {
